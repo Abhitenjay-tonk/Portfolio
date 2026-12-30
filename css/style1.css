@@ -1,0 +1,234 @@
+
+body {
+  background-color: #FFE1AF;
+  color: #957C62;
+  font-family: "Kalam", cursive;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: "Smokum", serif;
+  font-weight: 400;
+  color: #B77466;
+}
+
+h1 {
+  font-size: 44px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-family: "Kalam", cursive;
+  font-weight: 700;
+  color: #B77466;
+  font-size: 22px;
+}
+
+a {
+  color: #B77466;
+}
+
+a:hover {
+  color: #957C62;
+}
+
+hr {
+  border: none;
+  border-top: 2px dashed #E2B59A;
+  margin: 0;
+}
+
+/* ===== Header & Navbar ===== */
+header {
+  background-color: #B77466;
+  padding: 16px 0;
+  text-align: center;
+}
+
+header a {
+  color: #FFE1AF;
+  text-decoration: none;
+  font-size: 19px;
+}
+
+header a:hover {
+  color: #E2B59A;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+/* ===== Sections & Cards ===== */
+section {
+  padding: 48px 0;
+}
+
+article, aside {
+  background-color: #FFE1AF;
+  border: 2px solid #E2B59A;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Highlight box for "Based In" */
+aside {
+  background-color: #B77466;
+  border-color: #957C62;
+  color: #FFE1AF;
+}
+
+aside h3 {
+  color: #FFE1AF;
+}
+
+/* ===== Images ===== */
+figure {
+  margin: 0 0 14px 0;
+  text-align: center;
+}
+
+/* Hero illustration */
+.hero-art img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  border: 2px solid #E2B59A;
+  border-radius: 10px;
+}
+
+/* Featured PULSEWATCH photo (object-fit keeps it from stretching) */
+.featured-img img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border: 2px solid #E2B59A;
+  border-radius: 10px;
+}
+
+/* Lower 3 project images */
+.project-img {
+  border: 2px solid #E2B59A;
+  border-radius: 8px;
+}
+
+.project-img img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Keeps the full Code X-Ray screenshot visible on a dark background */
+.project-dark {
+  background-color: #080d18;
+}
+
+.project-img .img-contain {
+  object-fit: contain;
+}
+
+/* Centers the square AyushMantra logo cleanly */
+.project-logo-box {
+  border: none;
+}
+
+.project-img .img-logo {
+  width: auto;
+  max-width: 100%;
+  height: 180px;
+  border: 2px solid #E2B59A;
+  border-radius: 18px;
+}
+
+/* ===== Skills Tags ===== */
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  display: inline-block;
+  border: 1px solid #E2B59A;
+  border-radius: 16px;
+  padding: 4px 12px;
+  margin: 4px 4px 4px 0;
+  font-size: 15px;
+}
+
+/* ===== Buttons (overrides Bootstrap colors) ===== */
+.btn-dark {
+  background-color: #B77466;
+  border: 2px solid #B77466;
+  color: #FFE1AF;
+  border-radius: 20px;
+  padding: 6px 18px;
+  margin-right: 6px;
+  margin-top: 6px;
+}
+
+.btn-dark:hover {
+  background-color: #957C62;
+  border-color: #957C62;
+  color: #FFE1AF;
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  border: 2px solid #B77466;
+  color: #B77466;
+  border-radius: 20px;
+  padding: 6px 18px;
+  margin-top: 6px;
+}
+
+.btn-outline-dark:hover {
+  background-color: #E2B59A;
+  border-color: #B77466;
+  color: #957C62;
+}
+
+/* ===== Contact List ===== */
+#contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+#contact li {
+  margin-bottom: 6px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #957C62;
+  color: #FFE1AF;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer p {
+  margin: 0 0 6px 0;
+}
+
+footer a {
+  color: #FFE1AF;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #E2B59A;
+}
